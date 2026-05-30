@@ -17,7 +17,8 @@ X's final score = `Σ (weight × P(action))` across 14 predicted actions. This s
 ## Install
 
 ```
-/plugin install snarsnat/x-viral-posts@github
+/plugin marketplace add snarsnat/x-viral-posts
+/plugin install x-viral-posts@snarsnat
 ```
 
 ## Usage
