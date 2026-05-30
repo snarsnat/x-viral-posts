@@ -1,0 +1,19 @@
+{
+  "name": "snarsnat",
+  "owner": {
+    "name": "snarsnat"
+  },
+  "description": "X/Twitter viral post generator skill engineered around X's actual recommendation algorithm.",
+  "plugins": [
+    {
+      "name": "x-viral-posts",
+      "source": "./",
+      "description": "Algorithm-optimized X/Twitter post generator. Generates posts, replies, and timing strategy based on X's Phoenix scorer, banger screen, and engagement weight mechanics.",
+      "author": {
+        "name": "snarsnat"
+      },
+      "category": "social-media",
+      "homepage": "https://github.com/snarsnat/x-viral-posts"
+    }
+  ]
+}
