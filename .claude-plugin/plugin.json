@@ -1,0 +1,14 @@
+{
+  "name": "x-viral-posts",
+  "description": "X/Twitter viral post generator engineered around X's actual recommendation algorithm. Generates algorithm-optimized posts, reply suggestions, and posting strategy based on Phoenix scorer, banger screen, and engagement weight mechanics.",
+  "author": {
+    "name": "snarsnat",
+    "url": "https://github.com/snarsnat"
+  },
+  "version": "1.0.0",
+  "category": "social-media",
+  "skills": [
+    "./skills/x-viral-posts"
+  ],
+  "homepage": "https://github.com/snarsnat/x-viral-posts"
+}
